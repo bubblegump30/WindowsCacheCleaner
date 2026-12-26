@@ -22,6 +22,18 @@ The program is not code-signed, so Windows may show a warning the first time you
 
 > **Deleting is permanent.** Files do not go to the Recycle Bin. Open and check any **Check first** folder before cleaning it, because it may hold downloads or your own data.
 
+## Antivirus warnings
+
+On December 25, 2026, 6 of 70 scanners on VirusTotal flagged `CacheCleaner.exe` 1.0.0, including Microsoft (`Trojan:Win32/Wacatac.B!ml`) and Malwarebytes. We believe these are false alarms: the program is new and not code-signed, and most of the results are machine-learning guesses. We have reported it to Microsoft and are waiting for their review.
+
+You can check for yourself:
+
+- [VirusTotal report](https://www.virustotal.com/gui/file/dbedecc45df98f5d41413718320584a0f177cbd26ad4f065ffd98de4184125ae)
+- [Source code](https://github.com/bubblegump30/WindowsCacheCleaner/blob/main/CacheCleaner.cs), which you can read and build yourself
+- SHA-256 of the 1.0.0 download: `dbedecc45df98f5d41413718320584a0f177cbd26ad4f065ffd98de4184125ae`
+
+Please don't turn off your antivirus to run this program. If you're unsure, wait for the review.
+
 ## What it leaves alone
 
 - Links to other folders are never followed
